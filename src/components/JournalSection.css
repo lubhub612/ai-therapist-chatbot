@@ -1,0 +1,57 @@
+.journal-prompt {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.prompt-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1976d2;
+}
+
+.prompt-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.prompt-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  resize: none;
+  height: 80px;
+}
+
+.journal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #1565c0;
+}
+
+.new-prompt-btn {
+  background: #78909c;
+}
+
+.new-prompt-btn:hover {
+  background: #546e7a;
+}

@@ -1,0 +1,292 @@
+/* NLPChatbot.css */
+.nlp-chatbot {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.chatbot-header h2 {
+  color: #1976d2;
+  margin: 0 0 10px 0;
+}
+
+.chatbot-header p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.chatbot-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.conversation-container {
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+.message {
+  margin-bottom: 15px;
+  max-width: 80%;
+}
+
+.user-message {
+  margin-left: auto;
+}
+
+.bot-message {
+  margin-right: auto;
+}
+
+.message-bubble {
+  padding: 12px 16px;
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.user-message .message-bubble {
+  background: #1976d2;
+  color: white;
+  border-top-right-radius: 4px;
+}
+
+.bot-message .message-bubble {
+  background: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+  border-top-left-radius: 4px;
+}
+
+.message-time {
+  font-size: 11px;
+  margin-top: 5px;
+  opacity: 0.7;
+}
+
+.user-message .message-time {
+  text-align: right;
+}
+
+.message-intent {
+  font-size: 10px;
+  margin-top: 3px;
+  opacity: 0.6;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.chat-input {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #eee;
+  background: white;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 24px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input input:focus {
+  border-color: #1976d2;
+}
+
+.send-btn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s;
+  margin-left: 10px;
+}
+
+.send-btn:hover {
+  background: #1565c0;
+}
+
+.nlp-insights {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  overflow-y: auto;
+  max-height: 600px;
+}
+
+.nlp-insights h3 {
+  color: #1976d2;
+  margin: 0 0 15px 0;
+}
+
+.insight-section {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.insight-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.insight-section h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.sentiment-score {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.score-label {
+  font-weight: 500;
+}
+
+.score-value {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.score-value.positive {
+  background: #4caf50;
+  color: white;
+}
+
+.score-value.negative {
+  background: #f44336;
+  color: white;
+}
+
+.score-value.neutral {
+  background: #ffc107;
+}
+
+.sentiment-chart {
+  height: 150px;
+  margin-top: 10px;
+}
+
+.intent-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #1976d2;
+  color: white;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.entity-group {
+  margin-bottom: 10px;
+}
+
+.entity-label {
+  font-weight: 500;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.entity-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.entity-tag {
+  padding: 4px 8px;
+  background: #e3f2fd;
+  color: #1976d2;
+  border-radius: 12px;
+  font-size: 12px;
+  border: 1px solid #bbdefb;
+}
+
+.context-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.context-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.context-label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #666;
+}
+
+.context-value {
+  font-size: 14px;
+  color: #333;
+  text-align: right;
+  max-width: 60%;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  .chatbot-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .conversation-container {
+    height: 400px;
+  }
+  
+  .nlp-insights {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .message {
+    max-width: 90%;
+  }
+  
+  .context-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+  
+  .context-value {
+    text-align: left;
+    max-width: 100%;
+  }
+}

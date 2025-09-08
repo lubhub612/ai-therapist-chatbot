@@ -1,0 +1,263 @@
+/* MoodTimeline.css */
+.mood-timeline {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.timeline-header h2 {
+  color: #1976d2;
+  margin: 0;
+}
+
+.time-range-selector {
+  display: flex;
+  background: #f5f5f5;
+  border-radius: 20px;
+  padding: 4px;
+}
+
+.time-range-selector button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 16px;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.time-range-selector button.active {
+  background: #1976d2;
+  color: white;
+}
+
+.chart-container {
+  height: 300px;
+  margin-bottom: 30px;
+}
+
+.mood-calendar {
+  margin-bottom: 20px;
+}
+
+.mood-calendar h3 {
+  color: #1976d2;
+  margin-bottom: 15px;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.calendar-weekdays div {
+  padding: 5px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.calendar-day {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid #eee;
+}
+
+.calendar-day:hover {
+  background-color: #f0f0f0;
+}
+
+.calendar-day.today {
+  border: 2px solid #1976d2;
+}
+
+.calendar-day.empty {
+  background-color: #f9f9f9;
+  cursor: default;
+}
+
+/* Mood color classes */
+.calendar-day.mood-1 {
+  background-color: rgba(255, 82, 82, 0.2);
+}
+
+.calendar-day.mood-2 {
+  background-color: rgba(255, 183, 77, 0.2);
+}
+
+.calendar-day.mood-3 {
+  background-color: rgba(255, 241, 118, 0.2);
+}
+
+.calendar-day.mood-4 {
+  background-color: rgba(174, 213, 129, 0.2);
+}
+
+.calendar-day.mood-5 {
+  background-color: rgba(76, 175, 80, 0.2);
+}
+
+.mood-dot {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.mood-1 .mood-dot {
+  background-color: #ff5252;
+}
+
+.mood-2 .mood-dot {
+  background-color: #ffb74d;
+}
+
+.mood-3 .mood-dot {
+  background-color: #fff176;
+}
+
+.mood-4 .mood-dot {
+  background-color: #aed581;
+}
+
+.mood-5 .mood-dot {
+  background-color: #4caf50;
+}
+
+.mood-legend {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.color-dot.mood-1 {
+  background-color: #ff5252;
+}
+
+.color-dot.mood-2 {
+  background-color: #ffb74d;
+}
+
+.color-dot.mood-3 {
+  background-color: #fff176;
+}
+
+.color-dot.mood-4 {
+  background-color: #aed581;
+}
+
+.color-dot.mood-5 {
+  background-color: #4caf50;
+}
+
+.selected-date-details {
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.selected-date-details h3 {
+  margin-top: 0;
+  color: #1976d2;
+}
+
+.mood-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mood-level {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.mood-level.mood-1 {
+  background-color: #ff5252;
+  color: white;
+}
+
+.mood-level.mood-2 {
+  background-color: #ffb74d;
+  color: white;
+}
+
+.mood-level.mood-3 {
+  background-color: #fff176;
+}
+
+.mood-level.mood-4 {
+  background-color: #aed581;
+}
+
+.mood-level.mood-5 {
+  background-color: #4caf50;
+  color: white;
+}
+
+.mood-note {
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+  border-left: 3px solid #1976d2;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .timeline-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .mood-legend {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .calendar-day {
+    height: 35px;
+    font-size: 14px;
+  }
+}

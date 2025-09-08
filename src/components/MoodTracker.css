@@ -1,0 +1,81 @@
+.mood-tracker {
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+.mood-options {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.mood-option {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.mood-option:hover {
+  transform: scale(1.2);
+}
+
+.selected-mood {
+  font-size: 14px;
+  margin-top: 10px;
+  padding: 8px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.mood-history {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.mood-chart h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 120px;
+}
+
+.chart-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar {
+  width: 30px;
+  border-radius: 4px 4px 0 0;
+}
+
+.bar-label {
+  font-size: 10px;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.no-data {
+  font-size: 14px;
+  text-align: center;
+  padding: 10px;
+  color: #78909c;
+}

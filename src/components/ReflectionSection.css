@@ -1,0 +1,27 @@
+.reflection-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.reflection-text {
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.reflection-prompts h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #1976d2;
+}
+
+.reflection-prompts ul {
+  padding-left: 20px;
+}
+
+.reflection-prompts li {
+  font-size: 13px;
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
